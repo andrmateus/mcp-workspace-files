@@ -1,0 +1,4 @@
+command: ["python", "server.py"]
+env:
+  - name: ROOT_DIR
+    value: "/Users/voce@empresa.com/projeto_teste"
